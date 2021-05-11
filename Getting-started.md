@@ -1,6 +1,6 @@
 # First login
 
-`ssh your_account@login_node`
+`ssh your_account@iut01.icepp.s.u-tokyo.ac.jp`
 
 * Use the initial password given to you by the administrator to log in.
 * Upon successful authentication, you will be immediately prompted to change the password.
