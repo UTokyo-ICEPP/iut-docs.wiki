@@ -1,0 +1,57 @@
+# Use SSH jump to directly login to an internal machine
+
+```
+ssh -J _user_@iut01.icepp.s.u-tokyo.ac.jp _user_@_target_machine_
+```
+
+# Use jupyter in a GPU-enabled singularity container from your laptop
+
+1. On a GPU machine
+
+```
+singularity instance start --nv /usr/local/share/singularity/_your_favorite_container_ myjupyter
+singularity shell instance://myjupyter
+jupyter lab --no-browser --port _port_
+exit
+```
+
+`_port_` must be chosen so that it doesn't clash with others' applications; in practice you can test multiple values starting from 8888 and see if jupyter starts (it won't if the port is being used).
+
+2. Set up a SOCKS5 proxy for your browser
+
+For Firefox: Install FoxyProxy plugin
+For Chrome: SwitchyOmega plugin? (Not confirmed)
+For Safari: From system config?
+For Edge: You are on your own
+
+Whatever the method is, try to set up a SOCKS5 proxy connection through `localhost` port 9123.
+
+Then in the terminal of your laptop, do
+
+```
+ssh -ND 9123 _user_@iut01.icepp.s.u-tokyo.ac.jp
+```
+
+If you are unable to set up a SOCKS5 proxy, you can alternatively use SSH local port forwarding:
+
+```
+ssh -NL 9123:_your_gpu_machine_:_port_ _user_@iut01.icepp.s.u-tokyo.ac.jp
+```
+
+3. Connect to the jupyter server from your browser
+
+If SOCKS5 proxy setting is successful, you should be able to type in
+
+```
+http://_your_gpu_machine_:_port_
+```
+
+in your browser and access the running jupyter server.
+
+If you are using the alternative method, use
+
+```
+http://localhost:9123
+```
+
+instead.
