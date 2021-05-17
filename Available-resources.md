@@ -4,15 +4,19 @@ By default, each user has a 10GB quota on the home directory. Ask an administrat
 
 Home is mounted on each machine via NFS. NFS does not perform well under rapid read/write of many small files. A performance degradation caused by a user affects all other users. While rapid read/write is sometimes unavoidable, please be considerate of others.
 
-Full backups of home directories are created every day. Each backup image is held for 4 days at iutbkup1:/local/backup/home.
+Full backups of home directories are created every day (see below for details).
 
 # Data directory
 
-Each user gets a 200GB data directory under /data. Ask an administrator if you need more space.
+Each user gets a 200GB data directory under `/data`. Ask an administrator if you need more space.
 
 Data directories are also mounted via NFS.
 
 Data directories are not backed up, and therefore should be used to store (relatively) easily reproducible files.
+
+# Home directory backup
+
+A full backup and daily snapshots of the home directory is available at `/backup/home[.X]/_user_`. Backup is taken every day around midnight. `/backup/home` contains the latest backup, and `/backup/home.X` contains the state of the home directory from X days ago.
 
 # GPU
 
