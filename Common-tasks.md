@@ -11,7 +11,9 @@ ssh -J _user_@iut01.icepp.s.u-tokyo.ac.jp _user_@_target_machine_
 ```
 singularity instance start --nv /usr/local/share/singularity/_your_favorite_container_ myjupyter
 singularity shell instance://myjupyter
-jupyter lab --no-browser --port _port_
+jupyter lab --no-browser --port _port_ &
+# If you are a notebook user
+#jupyter notebook --no-browser --port _port_ &
 exit
 ```
 
