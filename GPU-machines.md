@@ -13,7 +13,7 @@ Because our A100 machine is a shared resource, this is not considered safe and c
 
 ### Singularity usage
 
-Some of the images from NGC mentioned above have been converted to singularity images (in SIF format) and are available at `/usr/local/share/singularity`. To enter a container for your favorite framework (with GPU support enabled), do
+Some of the images from NGC mentioned above have been converted to singularity images (in SIF format) and are available at `/data/singularity`. To enter a container for your favorite framework (with GPU support enabled), do
 
 ```
 singularity shell --nv /usr/local/share/singularity/__a_container_image__.sif
@@ -27,6 +27,19 @@ Singularity automatically bind-mounts the following directories so that they are
 * `/dev`
 * `/proc`
 * `/local/data`
+
+### Using miniconda / venv within singularity
+
+* Miniconda is installed under /opt/conda in most of the containers. You may need to do
+   ```
+   /opt/conda/bin/conda init
+   source ~/.bashrc
+   ```
+   before being able to use conda in the container.
+* To use the virtual environment within the container, invoke singularity with a bind mount to the environment directory:
+   ```
+   singularity [shell|run|instance] [other options] --bind /your/env/dir:/mount/point/in/container /data/singularity/container.sif [commands]
+   ```
 
 ### Creating new containers
 
