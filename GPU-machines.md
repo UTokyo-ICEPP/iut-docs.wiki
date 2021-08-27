@@ -16,7 +16,7 @@ Because our A100 machine is a shared resource, this is not considered safe and c
 Some of the images from NGC mentioned above have been converted to singularity images (in SIF format) and are available at `/data/singularity`. To enter a container for your favorite framework (with GPU support enabled), do
 
 ```
-singularity shell --nv /usr/local/share/singularity/__a_container_image__.sif
+singularity shell --nv /data/singularity/__a_container_image__.sif
 ```
 
 Singularity automatically bind-mounts the following directories so that they are available both inside and outside the container:
