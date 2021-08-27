@@ -26,7 +26,7 @@ For Chrome: SwitchyOmega plugin
 For Safari: From system config
 For Edge: You are on your own
 
-Whatever the method is, try to set up a SOCKS5 proxy connection through `localhost` port _tunnel_port_ (can be any port number >= 1024).
+Whatever the method is, try to set up a SOCKS5 proxy connection through `localhost` port `_tunnel_port_` (can be any port number >= 1024).
 
 Then in the terminal of your laptop, do
 
