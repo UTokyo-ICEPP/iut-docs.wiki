@@ -1,6 +1,6 @@
 # First login
 
-`ssh your_account@iut01.icepp.s.u-tokyo.ac.jp`
+`ssh your_account@iutlogin.icepp.s.u-tokyo.ac.jp`
 
 * Use the initial password given to you by the administrator to log in.
 * Upon successful authentication, you will be immediately prompted to change the password.
@@ -25,9 +25,8 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
 
 # Available nodes
 
-* iut01.icepp.s.u-tokyo.ac.jp
+* iutlogin.icepp.s.u-tokyo.ac.jp
   * Login node
-  * Carries 2 Tesla V100 boards
   * CentOS 7
 * iutgpu01.iut.icepp.s.u-tokyo.ac.jp
   * NVIDIA DGX A100 (160GB)
@@ -38,6 +37,9 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
 * iutgpu03.iut.icepp.s.u-tokyo.ac.jp
   * Carries 1 RTX 3090 board (24GB)
   * Ubuntu 20.04
+* iutgpu04.iut.icepp.s.u-tokyo.ac.jp
+  * Carries 2 Tesla V100 boards
+  * CentOS 7
 * iutd01.iut.icepp.s.u-tokyo.ac.jp
   * Disk server
   * NFS mounted on other machines, so normally you don't need to log in to this node
