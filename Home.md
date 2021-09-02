@@ -2,4 +2,5 @@
 * [[Instructions on using the GPU machines|GPU machines]]
 * [[Home directories and storage|Available resources]]
 * [[Tips and recipes for common tasks|Common tasks]]
+* [[Using the Windows virtual machines|Using the Windows virtual machines]]
 * [[To know more about user accounts and directories|Accounts and authentication]]
