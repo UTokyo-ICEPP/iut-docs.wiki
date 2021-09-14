@@ -32,13 +32,13 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
   * NVIDIA DGX A100 (160GB)
   * NVIDIA DGX OS 5 (Ubuntu 20.04)
 * iutgpu02.iut.icepp.s.u-tokyo.ac.jp
-  * Carries 4 A100 and 4 V100 boards
+  * Carries 4 A100 and 4 V100 boards (40GB x 4 + 32GB x 4)
   * CentOS 7
 * iutgpu03.iut.icepp.s.u-tokyo.ac.jp
   * Carries 1 RTX 3090 board (24GB)
   * Ubuntu 20.04
 * iutgpu04.iut.icepp.s.u-tokyo.ac.jp
-  * Carries 2 Tesla V100 boards
+  * Carries 2 Tesla V100 boards (16GB + 32GB)
   * CentOS 7
 * iutd01.iut.icepp.s.u-tokyo.ac.jp
   * Disk server
