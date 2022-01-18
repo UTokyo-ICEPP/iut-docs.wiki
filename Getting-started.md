@@ -29,17 +29,20 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
   * Login node
   * CentOS 7
 * iutgpu01.iut.icepp.s.u-tokyo.ac.jp
-  * NVIDIA DGX A100 (160GB)
-  * NVIDIA DGX OS 5 (Ubuntu 20.04)
+  * NVIDIA DGX 8 A100 (40GB) boards
+  * NVIDIA DGX OS 5 (Based on Ubuntu 20.04)
 * iutgpu02.iut.icepp.s.u-tokyo.ac.jp
-  * Carries 4 A100 and 4 V100 boards (40GB x 4 + 32GB x 4)
+  * Carries 4 A100 (40GB) and 4 V100 (32GB) boards
   * CentOS 7
 * iutgpu03.iut.icepp.s.u-tokyo.ac.jp
-  * Carries 1 RTX 3090 board (24GB)
+  * Carries 1 RTX 3090 (24GB) board
   * Ubuntu 20.04
 * iutgpu04.iut.icepp.s.u-tokyo.ac.jp
-  * Carries 2 Tesla V100 boards (16GB + 32GB)
+  * Carries 1 V100 (16GB) and 1 V100 (32GB) boards
   * CentOS 7
+* iutgpu05.iut.icepp.s.u-tokyo.ac.jp
+  * Carries 2 A100 (80GB) boards
+  * Ubuntu 20.04
 * iutd01.iut.icepp.s.u-tokyo.ac.jp
   * Disk server
   * NFS mounted on other machines, so normally you don't need to log in to this node
