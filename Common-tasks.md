@@ -9,7 +9,12 @@ ssh -J _user_@iutlogin.icepp.s.u-tokyo.ac.jp _user_@_target_machine_
 1. On a GPU machine
 
 ```
-singularity instance start --nv /usr/local/share/singularity/_your_favorite_container_ myjupyter
+singularity instance start --nv /data/singularity/_your_favorite_container_ myjupyter
+```
+
+Most of the containers in the `/data/singularity` area are set up to start JupyterLab automatically when a singularity instance is created. For some specific ones (check if the container def file in [the repo](https://github.com/UTokyo-ICEPP/iut-singularity) has a `%startscript` block), you will need to enter the container and manually start the server:
+
+```
 singularity shell instance://myjupyter
 jupyter lab --no-browser --port _port_ &
 # If you are a notebook user
