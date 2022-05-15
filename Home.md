@@ -1,5 +1,5 @@
 * [[First read|Getting started]]
-* [[Instructions on using the GPU machines|GPU machines]]
+* [[Instructions on using the GPU machines|Containers for GPU machines]]
 * [[Home directories and storage|Available resources]]
 * [[Tips and recipes for common tasks|Common tasks]]
 * [[Using the Windows virtual machines|Using the Windows virtual machines]]
