@@ -4,6 +4,14 @@
 ssh -J _user_@iutlogin.icepp.s.u-tokyo.ac.jp _user_@_target_machine_
 ```
 
+or have the following in your ~/.ssh/config
+
+```
+Host *.iut.icepp.s.u-tokyo.ac.jp
+    ProxyJump _user_@iutlogin.icepp.s.u-tokyo.ac.jp
+    User _user_
+```
+
 # Use jupyter in a GPU-enabled singularity container from your laptop
 
 1. On a GPU machine
