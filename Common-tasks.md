@@ -12,6 +12,12 @@ Host *.iut.icepp.s.u-tokyo.ac.jp
     User _user_
 ```
 
+The latter combined with [[passwordless authentication|Accounts and authentication]] will allow a one-line login like
+
+```
+ssh iutgpu01.iut.icepp.s.u-tokyo.ac.jp
+```
+
 # Use jupyter in a GPU-enabled singularity container from your laptop
 
 1. On a GPU machine
