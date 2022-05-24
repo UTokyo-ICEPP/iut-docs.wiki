@@ -1,3 +1,19 @@
+# Use public key (password-less) login
+
+On your laptop, if `.ssh/id_rsa` does not exist
+
+```
+ssh-keygen
+```
+
+This command generates a public-private key pair. You can optionally set a password for your private key, but leave it empty to enable password-less SSH.
+
+Once the key pair is generated (or if it exists already), copy `.ssh/id_rsa.pub` (**NOT** `.ssh/id_rsa` which is the private key) to iutlogin:
+
+```
+ssh _user_@iutlogin.icepp.s.u-tokyo.ac.jp "echo $(cat .ssh/id_rsa.pub) >> ~/.ssh/authorized_keys"
+```
+
 # Use SSH jump to directly login to an internal machine
 
 ```
