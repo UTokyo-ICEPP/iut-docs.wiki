@@ -51,7 +51,7 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
 * iutgpu05.iut.icepp.s.u-tokyo.ac.jp
   * 64 cores (2.6GHz)
   * 1.6TB RAM
-  * A100 (80GB) x 2
+  * A100 (80GB) x 5
   * Ubuntu 20.04
 * iutd01.iut.icepp.s.u-tokyo.ac.jp
   * Disk server
