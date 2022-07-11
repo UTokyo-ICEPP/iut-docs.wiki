@@ -36,8 +36,8 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
 * iutgpu02.iut.icepp.s.u-tokyo.ac.jp
   * 56 cores (2.7GHz)
   * 1.6TB RAM
-  * A100 (40GB) x 4 + V100 (32GB) x 4
-  * CentOS 7
+  * A100 (40GB) x 4 + V100 (32GB) x 2
+  * Ubuntu 20.04
 * iutgpu03.iut.icepp.s.u-tokyo.ac.jp
   * 20 cores (2.4GHz)
   * 400GB RAM
