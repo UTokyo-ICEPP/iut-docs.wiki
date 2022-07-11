@@ -22,4 +22,4 @@ Backup directories are also auto-mounted and are thus not mounted unless a speci
 
 # GPU
 
-See the [[dedicated page|GPU machines]] for instructions and hints on using GPU machines.
+See the [[machine list|wiki/Getting-started#available-nodes]] for instructions and hints on using GPU machines.
