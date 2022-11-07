@@ -36,7 +36,7 @@ ssh iutgpu01.iut.icepp.s.u-tokyo.ac.jp
 
 # Use jupyter in a GPU-enabled singularity container from your laptop
 
-1. Start a jupyter server on a GPU machine (one-time operation)
+## 1. Start a jupyter server on a GPU machine (one-time operation)
 
 Log into a GPU machine of your preference and do
 
@@ -74,7 +74,7 @@ which produces an output like
 
 Log out from the GPU machine. You will not need to directly SSH into the machine from now on, unless you want to restart the singularity instance or use a different container.
 
-2. Open an SSH tunnel (Required for each connection)
+## 2. Open an SSH tunnel (Required for each connection)
 
 Ensure you have set up the SSH jump with ~/.ssh/config as described above. Then from your laptop terminal do
 
@@ -86,11 +86,11 @@ where `_port_` is the port number found in the singularity instance log (`8890` 
 
 When you are done for the day, you can kill the SSH process with Ctrl+C.
 
-3. Connect to the jupyter server
+## 3. Connect to the jupyter server
 
 In a web browser on your laptop, enter `http://localhost:_port_/lab` (i.e. URL in the second line of the singularity log)
 
-4. (Optional) Set up a SOCKS5 proxy for your browser
+## 4. (Optional) Set up a SOCKS5 proxy for your browser
 
 For Firefox: Install FoxyProxy plugin
 For Chrome: SwitchyOmega plugin
