@@ -121,9 +121,23 @@ http://_your_gpu_machine_:_port_
 
 Install the Visual Studio Code app. Then, within the app, install the "Remote - SSH" extension.
 
-### 3.2. Connect to iutlogin from VS Code
+### 3.2. Create a new SSH configuration file 
 
-Click the top search bar and select "Show and Run Commands", then select "Remote-SSH: Add New SSH Host...". Enter _user_@iutlogin.icepp.s.u-tokyo.ac.jp as the remote host name (you can omit _user_@ if you have configured your SSH connection as in the earlier part of this page). Once iutlogin is added to the host list, got to Show and Run Commands again and select "Remote-SSH: Connect Current Window to Host...". Enter the password if prompted, then select the workspace (directory) you want to open. You can edit anything in the directory as you would locally.
+Go to VS Code settings. Click Extensions > Remote - SSH on the left menu bar. Under Remote.SSH: Config File, enter a path to a new SSH configuration file to be used only with VS Code (example: ~/.ssh/config_vscode). Then from the search bar, select "Show and Run Commands" then "Remote-SSH: Open SSH Configuration File..." and select the newly specified path. Clear the file and add the following:
+
+```
+Host _some_name_~iutlogin
+    HostName iutlogin.icepp.s.u-tokyo.ac.jp
+    User _user_
+    RemoteCommand singularity shell /data/singularity/_your_container_
+    RequestTTY yes
+```
+
+Save the file.
+
+### 3.3. Connect to iutlogin from VS Code
+
+Go to Show and Run Commands again and select "Remote-SSH: Connect Current Window to Host..." and select `_some_name_~iutlogin`. Enter the password if prompted, then select the workspace (directory) you want to open. You can edit anything in the directory as you would locally.
 
 ### 3.3. Connect to a jupyter server
 
