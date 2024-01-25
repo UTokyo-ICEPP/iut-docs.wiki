@@ -36,6 +36,8 @@ ssh iutgpu01.iut.icepp.s.u-tokyo.ac.jp
 
 # Use jupyter in a GPU-enabled singularity container from your laptop
 
+You can edit jupyter notebooks from a browser (option 1) or the VS Code (option 2) on your local computer (e.g. laptop) with jupyter kernels running on the IUT GPU machines.
+
 ## 1. Start a jupyter server on a GPU machine (one-time operation)
 
 Log into a GPU machine of your preference and do
@@ -74,7 +76,9 @@ which produces an output like
 
 Log out from the GPU machine. You will not need to directly SSH into the machine from now on, unless you want to restart the singularity instance or use a different container.
 
-## 2. Open an SSH tunnel (Required for each connection)
+## 2. (Option 1) Access Jupyterlab from a browser
+
+### 2.1. Open an SSH tunnel (Required for each connection)
 
 Ensure you have set up the SSH jump with ~/.ssh/config as described above. Then from your laptop terminal do
 
@@ -86,11 +90,11 @@ where `_port_` is the port number found in the singularity instance log (`8890` 
 
 When you are done for the day, you can kill the SSH process with Ctrl+C.
 
-## 3. Connect to the jupyter server
+### 2.2. Connect to the jupyter server
 
 In a web browser on your laptop, enter `http://localhost:_port_/lab` (i.e. URL in the second line of the singularity log)
 
-## 4. (Optional) Set up a SOCKS5 proxy for your browser
+### 2.3. (Optional) Set up a SOCKS5 proxy for your browser
 
 For Firefox: Install FoxyProxy plugin
 For Chrome: SwitchyOmega plugin
@@ -110,3 +114,17 @@ Then from the browser, connect to
 ```
 http://_your_gpu_machine_:_port_
 ```
+
+## 3. (Option 2) Open jupyter notebooks on VS Code remotely
+
+### 3.1. Set up the VS Code environment
+
+Install the Visual Studio Code app. Then, within the app, install the "Remote - SSH" extension.
+
+### 3.2. Connect to iutlogin from VS Code
+
+Click the top search bar and select "Show and Run Commands", then select "Remote-SSH: Add New SSH Host...". Enter _user_@iutlogin.icepp.s.u-tokyo.ac.jp as the remote host name (you can omit _user_@ if you have configured your SSH connection as in the earlier part of this page). Once iutlogin is added to the host list, got to Show and Run Commands again and select "Remote-SSH: Connect Current Window to Host...". Enter the password if prompted, then select the workspace (directory) you want to open. You can edit anything in the directory as you would locally.
+
+### 3.3. Connect to a jupyter server
+
+When you open an .ipynb file remotely, there is by default no jupyter kernel attached to it. Click on "Select Kernel" at the top right of the notebook display, then select "Existing Jupyter Server..." > "Enter the URL of the running Jupyter Server...". In the URL panel enter `http://_your_gpu_machine_:_port_/lab`. Enter authentication details (token or password) when prompted, then select "★ Python 3 (ipykernel)".
