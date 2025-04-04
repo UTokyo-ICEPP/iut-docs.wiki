@@ -1,3 +1,7 @@
+# Obsolete
+
+Windows VMs (Windows Pro virtual machines running within Linux hosts) are no longer the preferred method for using Windows at the IUT system. The following documentation is kept only for reference.
+
 # Accessing the machines
 
 Windows VM are installed on iutvh0X hosts under host names iutwin0X.iut.icepp.s.u-tokyo.ac.jp. Authentication and authorization on Windows have not been synchronized with the rest of the IUT system, so you will need to ask for an account on a specific machine if you need to use one.
