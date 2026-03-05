@@ -32,27 +32,37 @@ Read the [[Accounts and authentication|Accounts and authentication]] page for ti
   * 256 cores (2.4GHz)
   * 2TB RAM
   * A100 (40GB) x 8
-  * NVIDIA DGX OS 5 (Based on Ubuntu 20.04)
+  * NVIDIA DGX OS 7 (Based on Ubuntu 24.04)
 * iutgpu02.iut.icepp.s.u-tokyo.ac.jp
   * 56 cores (2.7GHz)
   * 1.6TB RAM
-  * A100 (40GB) x 4 + V100 (32GB) x 2
-  * Ubuntu 20.04
+  * A100 (40GB) x 4
+  * Ubuntu 22.04
 * iutgpu03.iut.icepp.s.u-tokyo.ac.jp
   * 20 cores (2.4GHz)
   * 400GB RAM
   * RTX 3090 (24GB) x 1
-  * Ubuntu 20.04
+  * Ubuntu 24.04
 * iutgpu04.iut.icepp.s.u-tokyo.ac.jp
   * 64 cores (2.8GHz)
   * 800GB RAM
   * V100 (32GB) x 3
-  * Ubuntu 20.04
+  * Ubuntu 22.04
 * iutgpu05.iut.icepp.s.u-tokyo.ac.jp
   * 64 cores (2.6GHz)
   * 1.6TB RAM
-  * A100 (80GB) x 5
-  * Ubuntu 20.04
+  * A100 (80GB) x 10
+  * Ubuntu 22.04
+* iutgpu06.iut.icepp.s.u-tokyo.ac.jp
+  * 48 cores (2.1GHz)
+  * 1.0TB RAM
+  * RTX A6000 x 4 + RTX 4000 Ada Generation x 1
+  * Ubuntu 22.04
+* iutgpu07.iut.icepp.s.u-tokyo.ac.jp
+  * 112 cores (2.1GHz)
+  * 2.0TB RAM
+  * V100 (32GB) x 2
+  * Ubuntu 24.04
 * iutd01.iut.icepp.s.u-tokyo.ac.jp
   * Disk server
   * NFS mounted on other machines, so normally you don't need to log in to this node
